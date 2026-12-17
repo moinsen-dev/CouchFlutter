@@ -1,5 +1,13 @@
 # CouchFlutter
 
+## Übergabe · 17. Dezember 2026 · Paket-Skills
+
+1. [x] Dart MCP 1.2.2 lokal für Codex registriert und die Bibliothek über den Server fehlerfrei analysiert.
+2. [x] Drei [Paket-Skills](README.md#couchflutter-mit-einem-ki-assistenten-verwenden) hinzugefügt. Dart- und Codex-Prüfung, Flutter-Analyse, acht Pakettests und ein Beispieltest bestanden.
+3. [x] Separate Test-App mit lokaler Paketabhängigkeit verwendet. Codex erkennt alle drei Skills. Android- und tvOS-Runner erzeugt, Pluginbericht geprüft und beide Codebeispiele gemeinsam in zwei Widget-Tests ausgeführt. Keine erneute Geräteprüfung.
+
+Der bestehende Tag `v0.1.0` bleibt unverändert. Bis zur nächsten Paketversion sind die Skills separat über Git verfügbar.
+
 ## Übergabe · 17. Dezember 2026
 
 1. [x] Eigenständiges Flutter-Paket, Beispiel und Kommandozeilenwerkzeuge unter BSD-3-Clause.

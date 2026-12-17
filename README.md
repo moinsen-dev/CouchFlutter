@@ -75,6 +75,28 @@ Widget bookTile(String title, VoidCallback open, VoidCallback toggle) {
 
 Mehrere Buttons gehören unter einen gemeinsamen `CouchScreen`. Das [vollständige Beispiel](example/lib/main.dart) zeigt die Tastenbelegung und einen Rücksprung.
 
+## CouchFlutter mit einem KI-Assistenten verwenden
+
+| Skill | Beispielauftrag |
+| --- | --- |
+| [TV-Projekt einrichten](skills/couch-flutter-setup/SKILL.md) | „Prüfe unsere Plugins auf tvOS-Lücken und lege die TV-App neben der Handy-App an.“ |
+| [Fokus steuern](skills/couch-flutter-focus/SKILL.md) | „Nach dem Schließen des Players soll wieder die zuletzt gewählte Karte den Fokus haben.“ |
+| [Fernbedienung anbinden](skills/couch-flutter-remote/SKILL.md) | „Lass Vorlauf einmal um 30 Sekunden springen und teste, dass Zurück zuerst die Einblendung schließt.“ |
+
+Der Git-Tag `v0.1.0` enthält noch keine Skills. Mit dieser Version kannst du die Skills separat aus dem Repository holen. Führe im App-Verzeichnis für Codex diesen Befehl aus.
+
+```sh
+dart run skills@ add https://github.com/moinsen-dev/CouchFlutter.git --agent codex --all
+```
+
+Enthält deine aufgelöste Paketversion bereits den Ordner `skills/`, verwende stattdessen die mitgelieferten [Paket-Skills](https://dart.dev/tools/pub/package-skills).
+
+```sh
+dart run skills@ get --package couch_flutter --agent codex --all
+```
+
+Für Claude Code ersetze `--agent codex` durch `--agent claude`. Mit `dart run skills@ list` siehst du die installierten Skills. Öffne anschließend eine neue Sitzung im App-Verzeichnis.
+
 ## Plugins prüfen
 
 Im Verzeichnis einer bereits aufgelösten Flutter-App oder vom Paketverzeichnis aus mit einem Pfad zur App ausführen.
@@ -92,6 +114,7 @@ Die Prüfung liest den Laufzeitgraphen in `.dart_tool` und die Plattformangaben 
 flutter pub get
 flutter analyze
 flutter test
+dart run skills_lint@ --skills-directory skills
 cd example
 flutter test
 ```
